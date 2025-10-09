@@ -1,4 +1,4 @@
-# 🏦 Grandis-Banking-Group-Transactions-Report
+# 🏦 Grandis-Banking-Group-Transactions-Report (carried out in the year 2024)
 
 <img width="565" height="385" alt="Screenshot 2025-10-07 133906" src="https://github.com/user-attachments/assets/4c511b7d-999e-412f-8fc2-35847f92e28f" />
 
@@ -60,6 +60,10 @@ From the visualization:
 
 - The total number of transactions peaked in 2023 (≈479,220), indicating record engagement levels before a partial decline in   early 2024 (likely due to incomplete year data).
   
+
+# You can interact with the dashboard here: 
+(https://1drv.ms/x/c/af683bafeee73cb4/EXUCTmeiHphGm0es4-y3srEBkK0hrcS_bLrHnFZZYLpU5A?e=wR8WIU)
+
 
 ## 🧩 Conclusions:
 
